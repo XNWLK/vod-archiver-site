@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Twitch VOD Archiver</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+    h1 { font-size: 1.6rem; }
+    a { color: #6441a5; }
+    footer { margin-top: 3rem; font-size: 0.9rem; color: #666; }
+  </style>
+</head>
+<body>
+  <h1>Twitch VOD Archiver</h1>
+  <p>Twitch VOD Archiver is a personal tool that runs on its owner's own computer. Once a day it downloads the owner's own Twitch past broadcasts and uploads them to the owner's own YouTube channel, so streams aren't lost when Twitch deletes old videos.</p>
+  <p>It is not a public service. It is used only by its owner, and nobody else can sign in to it.</p>
+  <h2>What it does with Google / YouTube</h2>
+  <ul>
+    <li>Uploads videos to the owner's YouTube channel (YouTube Data API, <code>youtube.upload</code> scope).</li>
+    <li>Reads the channel name to confirm which channel it uploads to (<code>youtube.readonly</code> scope).</li>
+  </ul>
+  <p>See the <a href="privacy.html">privacy policy</a>.</p>
+  <footer>
+    <a href="privacy.html">Privacy policy</a> · Contact: <a href="https://github.com/XNWLK">github.com/XNWLK</a>
+  </footer>
+</body>
+</html>
